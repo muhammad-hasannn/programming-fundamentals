@@ -1,0 +1,15 @@
+#pragma once
+
+#include <string>
+
+namespace Utility {
+
+class Logger { 
+public:
+
+	static void info(const std::string& message); 
+	static void success(const std::string& message); 
+	static void error(const std::string& message); 
+};
+
+}

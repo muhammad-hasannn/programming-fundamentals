@@ -1,69 +1,65 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Object files
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
 
 # Executables
 *.exe
 *.out
 *.app
 
-# Build directories
+# Static and dynamic libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Common build output directories
 build/
 Build/
-build-*/
+bin/
+Bin/
+obj/
+Obj/
+out/
+Out/
+Debug/
+Release/
+x64/
+x86/
+Win32/
+ipch/
 
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
+# Visual Studio workspace and user settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
 
-# Temporary files
-*.tmp
-*.log
-*.bak
-*.swp
+# Visual Studio generated files
+*.VC.db
+*.VC.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.opendb
+*.sdf
+*.opensdf
+*.cache
 
-# vcpkg
-vcpkg_installed/
+# Visual Studio profiling and test results
+*.coverage
+*.coveragexml
+TestResults/
 
-# debug information files
-*.dwo
+# Visual Studio generated solution filters (usually keep these)
+# *.slnf
 
-# test output & cache
-Testing/
-.cache/
+# ==========================================
+# Visual Studio Code
+# ==========================================
+
+# Workspace-specific settings
+.vscode/

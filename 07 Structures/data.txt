@@ -1,0 +1,9 @@
+1001|The Alchemist| 350
+1002|Atomic Habits| 500
+1003|Think and Grow Rich| 450
+1005|Ikigai| 300
+1006|Deep Work| 550
+1007|How to Win Friends and Influence People| 400
+1008|Can’t Hurt Me| 650
+1009|The 7 Habits of Highly Effective People| 700
+1010|Start With Why| 480
