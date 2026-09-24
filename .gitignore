@@ -53,13 +53,8 @@ ipch/
 *.coverage
 *.coveragexml
 TestResults/
+*.slnf
 
-# Visual Studio generated solution filters (usually keep these)
-# *.slnf
 
-# ==========================================
 # Visual Studio Code
-# ==========================================
-
-# Workspace-specific settings
 .vscode/
